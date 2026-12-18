@@ -1,6 +1,6 @@
 # fabian.57: personal landing page
 
-Personal landing page for **Fabian Greavu**: ML / GenAI & Computer Vision engineer in Florence, freelancer at **Gear 57** and organizer of **GDG Firenze**.
+Personal landing page for **Fabian Greavu**: Senior AI Engineer at **Made To Sell**, ML / GenAI & Computer Vision engineer in Florence, freelancer with **Gear 57** and organizer of **GDG Firenze**.
 
 - Plain HTML, CSS and JavaScript, with no build step and no dependencies
 - Bilingual: **English / Italiano** switch, remembered across visits

@@ -9,12 +9,13 @@
 
   var DICT = {
     en: {
-      "meta.title": "Fabian Greavu · ML & GenAI Engineer",
-      "meta.description": "Fabian Greavu: Machine Learning, GenAI and Computer Vision engineer based in Florence, Italy. Freelancer at Gear 57 and GDG Firenze organizer.",
+      "meta.title": "Fabian Greavu · Senior AI Engineer",
+      "meta.description": "Fabian Greavu: Senior AI Engineer at Made To Sell, working on Machine Learning, GenAI and Computer Vision in Florence, Italy. GDG Firenze organizer.",
 
       "skip": "Skip to content",
       "lang.label": "Language",
       "nav.about": "About",
+      "nav.experience": "Experience",
       "nav.services": "What I do",
       "nav.projects": "Projects",
       "nav.talks": "Community",
@@ -24,9 +25,9 @@
 
       "hero.hello": "Hi, I'm",
       "hero.roles": [
+        "Senior AI Engineer @ Made To Sell",
         "ML / Deep Learning Engineer",
         "GenAI & Computer Vision Developer",
-        "Freelancer @ Gear 57",
         "GDG Firenze Organizer",
         "Arduino & Raspberry Pi tinkerer"
       ],
@@ -38,15 +39,29 @@
       "hero.scroll": "Scroll to About",
 
       "about.title": "Turning data into things that work",
-      "about.p1": "I'm a <strong>Machine Learning engineer</strong> based in <strong>Florence</strong>, with a degree in Computer Science from the University of Florence. I work as a freelancer with my own firm, <strong>Gear 57</strong>, in collaboration with <strong>Graftholders</strong>, designing and shipping AI solutions for real businesses.",
+      "about.p1": "I'm a <strong>Senior AI Engineer</strong> at <strong>Made To Sell</strong>, a consulting company that helps retail brands strengthen their sales networks and grow sell-out performance. I'm based in <strong>Florence</strong>, where I graduated in Computer Science. Alongside that, I still take on selected freelance projects with my own firm, <strong>Gear 57</strong>, in collaboration with <strong>Graftholders</strong>.",
       "about.p2": "My focus moves between <strong>GenAI applications</strong> (RAG, agents, LLM evaluation), <strong>computer vision</strong>, <strong>anomaly detection</strong> and <strong>NLP</strong>. Lately I've been going deep on cloud-native AI on <strong>AWS</strong> and <strong>GCP</strong>.",
-      "about.p3": "Outside client work I'm an <strong>organizer of GDG Firenze</strong>, the Google Developer Group in Florence, where I give talks and help run meetups. When I'm away from the keyboard, I'm probably soldering something with an <strong>Arduino</strong> or a <strong>Raspberry Pi</strong>.",
+      "about.p3": "Outside work I'm an <strong>organizer of GDG Firenze</strong>, the Google Developer Group in Florence, where I give talks and help run meetups. When I'm away from the keyboard, I'm probably soldering something with an <strong>Arduino</strong> or a <strong>Raspberry Pi</strong>.",
       "about.facts": "Quick facts",
-      "about.t.role": "\"ML / GenAI Engineer\"",
+      "about.t.role": "\"Senior AI Engineer\"",
+      "about.t.side": "\"Gear 57 (freelance)\"",
       "about.t.based": "\"Florence, IT\"",
       "about.s1": "open-source repos",
       "about.s2": "talks & competitions",
       "about.s3": "GDG Firenze members",
+
+      "xp.title": "Experience",
+      "xp.now": "Current",
+      "xp.j1.date": "Dec 2026 – present",
+      "xp.j1.text": "A consulting company focused on retail: strategy for top management, sales-network training and digital solutions that lift sell-out performance. Here I bring AI and GenAI into the company's products and processes.",
+      "xp.j2.date": "Ongoing",
+      "xp.j2.role": "Freelance ML / GenAI Engineer",
+      "xp.j2.org": "Gear 57 · with Graftholders",
+      "xp.j2.text": "My own firm, through which I take on selected machine learning, computer vision and GenAI projects, working with Graftholders on GenAI consulting.",
+      "xp.edu.date": "Education",
+      "xp.edu.role": "Degree in Computer Science",
+      "xp.edu.org": "University of Florence",
+      "xp.edu.text": "Where my passion for machine learning took shape: projects on reinforcement learning, parallel algorithms such as mean shift, perceptrons and optimisation methods.",
 
       "services.title": "What I do",
       "services.intro": "From the first prototype to a monitored service in production, I cover the full lifecycle of an AI product.",
@@ -98,7 +113,7 @@
       "stack.g6": "Maker",
 
       "maker.title": "The maker corner",
-      "maker.text": "Away from client work, I love bridging software and hardware: IR remotes controlled by a Raspberry Pi and a NodeMCU, PC lights driven by Arduino, a gardening web server running on an ESP8266, and small exporters pushing metrics into Prometheus.",
+      "maker.text": "Away from work, I love bridging software and hardware: IR remotes controlled by a Raspberry Pi and a NodeMCU, PC lights driven by Arduino, a gardening web server running on an ESP8266, and small exporters pushing metrics into Prometheus.",
       "maker.l1": "IR remotes over Wi-Fi",
       "maker.l2": "Arduino PC lighting",
       "maker.l3": "smart garden on NodeMCU",
@@ -111,12 +126,13 @@
     },
 
     it: {
-      "meta.title": "Fabian Greavu · Ingegnere ML & GenAI",
-      "meta.description": "Fabian Greavu: ingegnere Machine Learning, GenAI e Computer Vision a Firenze. Freelance con Gear 57 e organizzatore del GDG Firenze.",
+      "meta.title": "Fabian Greavu · Senior AI Engineer",
+      "meta.description": "Fabian Greavu: Senior AI Engineer in Made To Sell, si occupa di Machine Learning, GenAI e Computer Vision a Firenze. Organizzatore del GDG Firenze.",
 
       "skip": "Vai al contenuto",
       "lang.label": "Lingua",
       "nav.about": "Chi sono",
+      "nav.experience": "Esperienza",
       "nav.services": "Cosa faccio",
       "nav.projects": "Progetti",
       "nav.talks": "Community",
@@ -126,9 +142,9 @@
 
       "hero.hello": "Ciao, sono",
       "hero.roles": [
+        "Senior AI Engineer @ Made To Sell",
         "Ingegnere ML / Deep Learning",
         "Sviluppatore GenAI & Computer Vision",
-        "Freelance @ Gear 57",
         "Organizzatore GDG Firenze",
         "Smanettone di Arduino & Raspberry Pi"
       ],
@@ -140,15 +156,29 @@
       "hero.scroll": "Scorri alla sezione Chi sono",
 
       "about.title": "Trasformo i dati in soluzioni che funzionano",
-      "about.p1": "Sono un <strong>ingegnere Machine Learning</strong> con base a <strong>Firenze</strong>, laureato in Informatica all'Università di Firenze. Lavoro come freelance con la mia ditta, <strong>Gear 57</strong>, in collaborazione con <strong>Graftholders</strong>, progettando e mettendo in produzione soluzioni di intelligenza artificiale per aziende reali.",
+      "about.p1": "Sono <strong>Senior AI Engineer</strong> in <strong>Made To Sell</strong>, società di consulenza che aiuta i brand del retail a rafforzare la propria rete vendita e a migliorare le performance di sell-out. Vivo a <strong>Firenze</strong>, dove mi sono laureato in Informatica. In parallelo continuo a seguire alcuni progetti selezionati come freelance con la mia ditta, <strong>Gear 57</strong>, in collaborazione con <strong>Graftholders</strong>.",
       "about.p2": "Mi muovo tra <strong>applicazioni GenAI</strong> (RAG, agenti, valutazione di LLM), <strong>computer vision</strong>, <strong>anomaly detection</strong> e <strong>NLP</strong>. Ultimamente sto approfondendo l'AI cloud-native su <strong>AWS</strong> e <strong>GCP</strong>.",
-      "about.p3": "Oltre ai progetti per i clienti sono <strong>organizzatore del GDG Firenze</strong>, il Google Developer Group fiorentino, dove tengo talk e aiuto a organizzare i meetup. Quando non sono alla tastiera, probabilmente sto saldando qualcosa con un <strong>Arduino</strong> o un <strong>Raspberry Pi</strong>.",
+      "about.p3": "Fuori dal lavoro sono <strong>organizzatore del GDG Firenze</strong>, il Google Developer Group fiorentino, dove tengo talk e aiuto a organizzare i meetup. Quando non sono alla tastiera, probabilmente sto saldando qualcosa con un <strong>Arduino</strong> o un <strong>Raspberry Pi</strong>.",
       "about.facts": "In breve",
-      "about.t.role": "\"Ingegnere ML / GenAI\"",
+      "about.t.role": "\"Senior AI Engineer\"",
+      "about.t.side": "\"Gear 57 (freelance)\"",
       "about.t.based": "\"Firenze, IT\"",
       "about.s1": "repository open source",
       "about.s2": "talk e competizioni",
       "about.s3": "membri del GDG Firenze",
+
+      "xp.title": "Esperienza",
+      "xp.now": "Attuale",
+      "xp.j1.date": "Dic 2026 – oggi",
+      "xp.j1.text": "Società di consulenza specializzata nel retail: strategia per il top management, formazione della rete vendita e soluzioni digitali per migliorare le performance di sell-out. Qui porto l'AI e la GenAI nei prodotti e nei processi dell'azienda.",
+      "xp.j2.date": "In corso",
+      "xp.j2.role": "Freelance ML / GenAI Engineer",
+      "xp.j2.org": "Gear 57 · con Graftholders",
+      "xp.j2.text": "La mia ditta, con cui seguo progetti selezionati di machine learning, computer vision e GenAI, collaborando con Graftholders sulla consulenza GenAI.",
+      "xp.edu.date": "Formazione",
+      "xp.edu.role": "Laurea in Informatica",
+      "xp.edu.org": "Università degli Studi di Firenze",
+      "xp.edu.text": "Dove ha preso forma la passione per il machine learning: progetti su reinforcement learning, algoritmi paralleli come il mean shift, percettroni e metodi di ottimizzazione.",
 
       "services.title": "Cosa faccio",
       "services.intro": "Dal primo prototipo a un servizio monitorato in produzione: seguo l'intero ciclo di vita di un prodotto AI.",
@@ -200,7 +230,7 @@
       "stack.g6": "Maker",
 
       "maker.title": "L'angolo del maker",
-      "maker.text": "Lontano dai progetti per i clienti, mi piace unire software e hardware: telecomandi IR controllati da un Raspberry Pi e un NodeMCU, luci del PC pilotate da Arduino, un web server per l'orto su ESP8266 e piccoli exporter che inviano metriche a Prometheus.",
+      "maker.text": "Lontano dal lavoro, mi piace unire software e hardware: telecomandi IR controllati da un Raspberry Pi e un NodeMCU, luci del PC pilotate da Arduino, un web server per l'orto su ESP8266 e piccoli exporter che inviano metriche a Prometheus.",
       "maker.l1": "telecomandi IR via Wi-Fi",
       "maker.l2": "luci del PC con Arduino",
       "maker.l3": "orto smart con NodeMCU",
